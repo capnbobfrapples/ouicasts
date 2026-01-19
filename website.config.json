@@ -1,0 +1,15 @@
+{
+  "id": "ox0f0k239ovvzrmi38yzz92ub4ltoa50",
+  "name": "Ouicasts",
+  "description": "A clearer, kinder way of casting for English-speaking actors in French and European productions.",
+  "url": "https://example.com",
+  "ogImage": "/og-image.png",
+  "favicon": "/vite.svg",
+  "twitter": {
+    "card": "summary_large_image",
+    "site": "@ouicasts"
+  },
+  "themeColor": "#2B6B6B",
+  "previewPort": 5258,
+  "previewUrl": "https://5258-i2rvqsr4w0of1g8u3w9ys.e2b.app"
+}
